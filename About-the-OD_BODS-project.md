@@ -38,3 +38,16 @@ See the [Project Monthly Plan](https://github.com/OpenDataScotland/the_od_bods/w
 ### Analytics & Visualisation
 * Python in .ipynb files exported to .html - Pandas, nbconvert, matplotlib
 * Future migration to: D3 - D3, SVG, JavaScript, HTML, CSS
+
+# History of the OD_BODS project
+* 2020 Feb-Aug--- [Ian](https://github.com/watty62) started an [audit of Scottish Open Data](https://github.com/watty62/SOD/blob/master/Local_authorities.md)
+* 2021 Jun--- At [CTC23](https://github.com/OpenDataScotland/the_od_bods/wiki/CTC23:-The-origins-of-the-OD_BODS-project), a group of people worked on collating the sources and adding analysis, working from Ian's original audit. The OD_BODS team is born.
+* 2021 Sep--- OD_BODS is presented at the Scottish Open Data Unconference 2021 [(SODU21)](http://sodu.live/) to positive feedback and suggested that the project should continue
+* 2021 Oct--- Plans are put into place to continue the project for 12 months with intention to present at SODU22.
+* to 2022 Oct--- We'll be working in-between and in concentrated efforts at CTC civic hacking events where we welcome everyone to join us if they can spare 2-12 hours of work over a weekend. Everyone and all skills welcome - there is plenty to share and learn!
+
+# Contact Us
+on Twitter [@opendata_sco](https://twitter.com/opendata_sco) 
+* For latest news
+* details about future hacking events 
+* or to join our Slack channel
