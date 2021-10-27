@@ -22,7 +22,7 @@ Expectation of 20 hours a month, 12 months = 240 hours
 * 22Q2 (End Jun 2022): Automate refreshes
 * 22Q3 (End Sep 2022): Expand on sources
 
-For a more detailed monthly plan see: 
+See the [Project Monthly Plan](https://github.com/OpenDataScotland/the_od_bods/wiki/Project-Monthly-Plan) for more detailed information
 
 
 # Tools & Tech
