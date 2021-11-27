@@ -15,6 +15,7 @@ permalink: /about/
 - go to jkan/_config.yml in root
 - find the section `#Nav bar`
 - add to structure and update <title> and <url/permalink>
+
 ` - title: About
     url: /about/`
 - save
