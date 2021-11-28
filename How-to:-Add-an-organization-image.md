@@ -34,6 +34,7 @@ To add an image,
 4. Find a logo  - either from Wikipedia (which is good for councils etc) or from the organisation's own website. If you are using wikipedia:
 
 	a. Go to Wikipedia (e.g. https://en.wikipedia.org/wiki/Category:Scottish_council_logos) and find the organization. 
+
 	b. Click on the link, then on the logo itself. Copy the file address.
 
 	If you are looking on the company website, you can load the website, then look at the site code. Look for "logo" and see if there is a direct link. Sometimes you need to stitch a relative path to the site root. Test that your link works in another tab. 
