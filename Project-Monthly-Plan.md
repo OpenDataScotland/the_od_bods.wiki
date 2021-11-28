@@ -4,22 +4,22 @@ The plan is currently for the 12 months Oct21 - Sep22 with the intention to pres
 ## 2021 Q4 Aim: Make front end more user-friendly
 
 ### Oct
-Set up environment for project
-* Comms
-* Repo
-* To-do list
-* Wiki for contributors
+☑️ Set up environment for project
+* ☑️ Comms
+* ☑️ Repo
+* ☑️ To-do list
+* ☑️ Wiki for contributors
 
 ### Nov
-Prepare mini-projects for CTC24 (Nov 27/28)
+☑️ Prepare mini-projects for CTC24 (Nov 27/28)
 1. Find
-* Dataset search & filter capability
-* Nicer styling
+* ☑️ Dataset search & filter capability
+* ☑️ Nicer styling
 2. Learn
-* Publish a page showing our project goals + web analytics
-* Static page explaining OD in Scotland (it’s not just Public Sector) 
-* Page for dataset analytics
-* OD Barometer 
+*  Publish a page showing our project goals + web analytics
+* ☑️ Static page explaining OD in Scotland (it’s not just Public Sector) 
+* ☑️ Page for dataset analytics
+* ☑️ OD Barometer 
 ### Dec
 * Follow up/ tidy on output from CTC24
 
