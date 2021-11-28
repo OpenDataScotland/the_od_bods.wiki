@@ -46,8 +46,11 @@ See the [Project Monthly Plan](https://github.com/OpenDataScotland/the_od_bods/w
 * 2021 Oct--- Plans are put into place to continue the project for 12 months with intention to present at SODU22.
 * to 2022 Oct--- We'll be working in-between and in concentrated efforts at CTC civic hacking events where we welcome everyone to join us if they can spare 2-12 hours of work over a weekend. Everyone and all skills welcome - there is plenty to share and learn!
 
-# Contact Us
-on Twitter [@opendata_sco](https://twitter.com/opendata_sco) 
+# Contact Us / Join Us
 * For latest news
 * details about future hacking events 
-* or to join our Slack channel
+* We're always happy for new collaborators to join us - no technical experience required, just interest
+
+Twitter [@opendata_sco](https://twitter.com/opendata_sco)
+
+[Slack: Open Data Scotland](https://join.slack.com/t/opendatascotland/shared_invite/zt-yfcc64tg-xIF1cOxkWbKZqI8ZBPzkGg) #od-bods
