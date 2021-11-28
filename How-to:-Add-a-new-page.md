@@ -9,6 +9,7 @@ title: About
 layout: default
 permalink: /about/
 ---
+{% include breadcrumbs.html %}
 ```
 
 - Update the <title> and <permalink>. Add content and save
