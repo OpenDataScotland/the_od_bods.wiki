@@ -26,8 +26,10 @@ See the [Project Monthly Plan](https://github.com/OpenDataScotland/the_od_bods/w
 
 
 # Tools & Tech
+[[images/datapipeline.png]]
 ### Scraper
-* ?
+* Python
+* C#
 ### Cleaning/ Processing
 * Python 
 ### Data storage
@@ -38,7 +40,7 @@ See the [Project Monthly Plan](https://github.com/OpenDataScotland/the_od_bods/w
 ### Analytics & Visualisation
 * Python in .ipynb files exported to .html - Pandas, nbconvert, matplotlib
 * Future migration to: D3 - D3, SVG, JavaScript, HTML, CSS
-[[images/datapipeline.png]]
+
 
 # History of the OD_BODS project
 * 2020 Feb-Aug--- [Ian](https://github.com/watty62) started an [audit of Scottish Open Data](https://github.com/watty62/SOD/blob/master/Local_authorities.md)
