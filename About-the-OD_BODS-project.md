@@ -35,8 +35,9 @@ See the [Project Monthly Plan](https://github.com/OpenDataScotland/the_od_bods/w
 ### Data storage
 * .csv in github
 ### Browser interface
-* JKAN (python)
+* [JKAN](https://jkan.io/)
 * HTML
+* Web analytics using [plausible](https://plausible.io/)
 ### Analytics & Visualisation
 * Python in .ipynb files exported to .html - Pandas, nbconvert, matplotlib
 * Future migration to: D3 - D3, SVG, JavaScript, HTML, CSS

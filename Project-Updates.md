@@ -1,3 +1,30 @@
+# April 2022
+- added plausible analytics to opendata.scot. Now we can quantify how many people are accessing the service! 
+
+# March 2022
+- we raised more issues but no commits in march.
+
+# February 2022
+- Hack weekend at CTC25!
+- added more sources including Public Health Scotland (PHS), Edinburgh City Council and Glasgow City Council which takes us up to 900+ datasets
+- Refreshed data from already known sources
+- started to look at comparing dataset movement between Jun 2021 and Feb 2022 (8 months)
+- started archive of dataset snapshots
+- Fixed several display errors
+- Fixed issue where datasets of the same name but different casing would overwrite.
+- tidied licensing categories
+- converted some of the static graphs in /Analytics to be real-time charts
+- tidied up data cleaning pipelines and improved documentation around it
+
+# January 2022
+- A well-deserved break to recover from Christmas/Covid.
+- Milestone 22Q1: Improve Data Started
+
+# December 2021
+- Added some datasets and organisations from wikidata
+- improved usability of interface
+- Attempted upgrade from Bootstrap 3 to Bootstrap 5. That didn't work out.
+
 # November 2021
 - We had a very productive hack weekend at CTC24!
     - closed 10 issues, opened 6 new ones
