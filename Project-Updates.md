@@ -1,5 +1,8 @@
 # April 2022
 - added plausible analytics to opendata.scot. Now we can quantify how many people are accessing the service! 
+- reduced the number of categories in the datasets from 744 to 14! The category filter is now usable again
+- automated a tiny bit more of the data listing process
+- we've been having some really exciting conversations about how to make dataset categorisation clever-er.
 
 # March 2022
 - we raised more issues but no commits in march.
