@@ -12,3 +12,4 @@ Inspired? Join us!
 "How to" guides
 - [How to: Add a new page](https://github.com/OpenDataScotland/the_od_bods/wiki/How-to:-Add-a-new-page)
 - [How to: Add an organization image](https://github.com/OpenDataScotland/the_od_bods/wiki/How-to:-Add-an-organization-image)
+- [How to: Add a category image](https://github.com/OpenDataScotland/the_od_bods/wiki/How-to:-Add-a-category-image)
