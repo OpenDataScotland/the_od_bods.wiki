@@ -10,11 +10,12 @@ To add a new category image
 8. In a text editor, open jkan/_data/schemas/categories.yml
 9. Edit in the new entry (eg for Tourism)into the correct positions follows
 
-`- name: Tourism`
-  `logo: /img/categories/tourism.svg`
-  `logo_credit: WEBTECHOPS LLP from the Noun Project`
-  `featured: true`
-
+```
+- name: Tourism
+  logo: /img/categories/tourism.svg
+  logo_credit: WEBTECHOPS LLP from the Noun Project
+  featured: true
+```
 10. Save the file.
 11. Commit both changes in Git and push the changes to Github. 
 12. The navigation will be rebuilt within a couple of minutes. 
