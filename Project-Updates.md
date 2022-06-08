@@ -1,3 +1,20 @@
+# June 2022
+- presented to the Aberdeen Python User Group meetup on 8 Jun. [Slides here](https://docs.google.com/presentation/d/1LEngLvSD7kPS95VVZzdJ8BGFI32jykuvweiykjxPw3E/edit#slide=id.p) and [challenges set here](https://github.com/PythonAberdeen/user_group/blob/master/2022-06/README.md)
+
+
+# May 2022
+- A very successful hack weekend at CTC26!
+    - 8 contributors and an estimated 120 person hours!
+    - set up monitoring alerts to auto open/close a ticket on our github project board when a publisher’s url goes offline so we know to investigate. 
+    - refactored API call scripts so they use a single source for publisher URLs for easier long-term maintenance
+    - successfully automated the entire pipeline using github actions 
+    - exposed our web analytics by exporting to a new [analytics repo](https://github.com/OpenDataScotland/opendata.scot_analytics)
+    - created 3 web scrapers converting our manual sources into automated calls
+    - improved categorisation including a new dedicated tourism category
+    - changed the way we create URLs, from arbitary ID to org+dataset name combination. This preserves URL permanency.
+
+
+
 # April 2022
 - added plausible analytics to opendata.scot. Now we can quantify how many people are accessing the service! 
 - reduced the number of categories in the datasets from 744 to 14! The category filter is now usable again
