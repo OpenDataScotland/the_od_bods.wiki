@@ -21,19 +21,19 @@ The plan is currently for the 12 months Oct21 - Sep22 with the intention to pres
 * ☑️ Page for dataset analytics
 * ☑️ OD Barometer 
 ### Dec
-* Follow up/ tidy on output from CTC24
+* ☑️ Follow up/ tidy on output from CTC24
 
 
 ## 2022 Q1 Aim: Fix known data source issues
-- Fix known bugs with API calls
-- Tidy up inconsistent dataset tags (using NLP?)
+- ☑️ Fix known bugs with API calls
+- ☑️ Tidy up inconsistent dataset tags (using NLP?)
 - Identify and locate any missing data from the 32 local authorities which we haven't found yet
-- Can we add more data features?
+- ☑️ Can we add more data features?
 
 ## 2022 Q2 Aim: Automate refreshes
-- Remove the dependency on manual refreshes
-- Automate API calls
-- Automate analytics pipeline
+- ☑️ Remove the dependency on manual refreshes
+- ☑️ Automate API calls
+- ☑️ Automate analytics pipeline
 
 ## 2022 Q3 Aim: Expand on sources
 - Identify any new data sources to add 
