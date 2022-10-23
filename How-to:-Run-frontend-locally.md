@@ -10,4 +10,6 @@ In terminal
 4. In your browser of choice, enter the server address `http://0.0.0.0:4000/` in the address bar
 5. When you're done, hit `CTRL+C` to kill the docker process.
 
+
 The first time `docker compose up` is run it will take a few minutes to setup the container. Subsequent loads will be quicker.
+If the docker container needs to be rebuilt in case of cacheing issues, run `docker compose down` followed by `docker compose up` to start it again.
